@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小数の学習アプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>小数の学習（3年生）</h1>
+        
+        <div id="game-screen">
+            <div class="question-container">
+                <p id="question-text">読み込み中...</p>
+                <input type="number" id="answer-input" step="0.1" placeholder="答えを入力">
+                <button id="check-btn">判定する</button>
+            </div>
+            <div id="feedback" class="hidden"></div>
+            <button id="next-btn" class="hidden">次の問題へ</button>
+        </div>
+
+        <div class="score-board">
+            正解数: <span id="score">0</span> / <span id="total">0</span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
